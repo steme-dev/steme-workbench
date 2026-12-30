@@ -1,0 +1,30 @@
+Steme Workbench
+Copyright (c) 2026 Rémy Loubradou. All rights reserved.
+
+By installing or using this program, you accept these terms. If you do not accept them, do not use it, and delete it.
+
+1. What you may do. You may download this program, install it on your own computers and use it, for your own work, paid or
+   not, free of charge. Nothing else is allowed.
+
+2. What you may not do without the written permission of Rémy Loubradou: give, sell, rent, host or publish the program or
+   any part of it; change it, or make another program from it; or decompile it or take it apart, except where the law allows
+   it whatever a licence says. Somebody else who wants it downloads it from where Rémy Loubradou publishes it.
+
+3. What you make is yours. The program claims nothing over your projects, or over the standards you or your agents write
+   with it.
+
+4. Other people's work. The program contains software and fonts under licences of their own, listed in
+   THIRD-PARTY-NOTICES.txt. Those licences apply to them, and nothing here takes away a right they give you.
+
+5. AT YOUR OWN RISK. THE PROGRAM IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING THAT IT WORKS, THAT IT HAS NO ERRORS, THAT WHAT IT SAYS IS RIGHT, THAT IT SUITS A PURPOSE, OR THAT IT INFRINGES
+   NO RIGHT. You alone decide to use it, and you alone answer for what you, your agents and your projects do with it. No
+   support, correction or new version is owed to you.
+
+6. NO LIABILITY. TO THE FULLEST EXTENT THE LAW ALLOWS, RÉMY LOUBRADOU IS NOT LIABLE FOR ANY CLAIM, LOSS OR DAMAGE OF ANY
+   KIND, DIRECT OR INDIRECT, INCLUDING LOST OR DAMAGED DATA, CODE, WORK, TIME, MONEY OR BUSINESS, THAT COMES FROM THE PROGRAM,
+   FROM USING IT OR FROM NOT BEING ABLE TO USE IT, EVEN IF TOLD THAT IT COULD HAPPEN.
+
+7. The end. These permissions stop if you break these terms. You then delete your copies. Points 5 and 6 still apply.
+
+8. If a court finds that part of these terms cannot be applied, the rest still applies.
